@@ -12,7 +12,7 @@ Authenticate with Google Gemini using OAuth — no API keys needed! This plugin 
 ## 📦 Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/cp-gem.git ~/.code_puppy/plugins/gemini_oauth
+git clone https://github.com/taylor995/cp-gem.git ~/.code_puppy/plugins/gemini_oauth
 ```
 
 That's it! Code Puppy will automatically load the plugin on next run.
