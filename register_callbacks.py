@@ -16,7 +16,7 @@ from urllib.parse import parse_qs, urlparse
 from code_puppy.callbacks import register_callback
 from code_puppy.messaging import emit_error, emit_info, emit_success, emit_warning
 
-from ..oauth_puppy_html import oauth_failure_html, oauth_success_html
+from code_puppy.plugins.oauth_puppy_html import oauth_failure_html, oauth_success_html
 from .config import GEMINI_OAUTH_CONFIG, get_token_storage_path
 from .utils import (
     OAuthContext,
